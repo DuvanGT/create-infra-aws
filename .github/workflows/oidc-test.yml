@@ -1,0 +1,21 @@
+name: oidc-test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  whoami:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Autenticarse en AWS con OIDC
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AWS_ROLE_ARN}}
+          aws-region: us-east-1
+
+      - name: ¿Quién soy?
+        run: aws sts get-caller-identity
