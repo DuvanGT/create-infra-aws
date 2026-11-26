@@ -1,9 +1,11 @@
 name: infra
 
 on:
-  workflow_dispatch:
+  #workflow_dispatch:
   # pull_request:
   #   branches: [main]
+  push:
+    branches: [ci-terraform-plan]
 
 permissions:
   id-token: write
