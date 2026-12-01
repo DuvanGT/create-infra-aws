@@ -1,6 +1,6 @@
 variable "region" {
   type        = string
-  description = "Región autilizar"
+  description = "Región a utilizar"
   default     = "us-east-1"
 }
 
