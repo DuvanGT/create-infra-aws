@@ -14,7 +14,7 @@ resource "aws_dynamodb_table" "items" {
     type = "S"
   }
   lifecycle {
-    prevent_destroy = true
+    prevent_destroy = false
   }
 }
 
