@@ -1,4 +1,4 @@
-name: infraestructura
+name: infra
 
 on:
   workflow_dispatch:
